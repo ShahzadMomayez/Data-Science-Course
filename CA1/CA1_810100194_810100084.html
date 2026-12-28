@@ -8191,7 +8191,7 @@ Player 4: Probability of winning = 0.2324
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Z-score: </span><span class="si">{</span><span class="n">z</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"P-value: </span><span class="si">{</span><span class="n">p_value</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"95% Confidence Interval: </span><span class="si">{</span><span class="n">confidence_interval</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Decision regarding null hypothesis: </span><span class="si">{</span><span class="s1">'Reject'</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">p_value</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">0.05</span><span class="w"> </span><span class="ow">or</span><span class="w"> </span><span class="p">(</span><span class="n">confidence_interval</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">0.5</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">confidence_interval</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">'Fail to reject'</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Decision regarding null hypothesis: </span><span class="si">{</span><span class="s1">'Reject'</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">p_value</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">0.05</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">'Fail to reject'</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8210,7 +8210,7 @@ Sample proportion: 0.47
 Z-score: -0.37
 P-value: 0.7150
 95% Confidence Interval: (0.287747252294951, 0.6455860810383823)
-Decision regarding null hypothesis: Reject
+Decision regarding null hypothesis: Fail to reject
 Sample size: 100
 Heads count: 61
 Sample proportion: 0.61
@@ -8240,7 +8240,7 @@ Decision regarding null hypothesis: Reject
 <ul>
 <li>Justification</li>
 </ul>
-<p>The null hypothesis is rejected if the <strong>non-hypothesis(p_hat) is in confidence interval</strong>, or if the <strong>p-value is less than 0.05</strong>, indicating that the coin is biased.</p>
+<p>The null hypothesis is rejected if the <strong>p-value is less than 0.05</strong>, or equivalently if the <strong>null value (0.5) lies outside the 95% confidence interval</strong>, indicating that the coin is biased. Otherwise, we fail to reject it: the data do not provide enough evidence of bias.</p>
 </div>
 </div>
 </div>
